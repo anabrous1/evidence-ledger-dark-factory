@@ -36,7 +36,9 @@ docker run --rm -p 8080:8080 -e PORT=8080 exposure
 # then GET http://localhost:8080/health -> {"status":"ok"}
 # (the CI proof below ran the same image with --network none and
 #  checked /health via docker exec, no outbound network)
-python -m harness check . --track exposure
+# Official harness check runs from a challenge-repo checkout against
+# this package (the harness itself is not vendored in this repo):
+#   python -m harness check <this-package> --track exposure
 ```
 Public clean-container proof in this repository's Actions:
 run 50590461976 (20 Dec 2026, success — "Build stage-4 image" and
