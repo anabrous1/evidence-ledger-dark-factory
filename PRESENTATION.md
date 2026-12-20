@@ -12,7 +12,7 @@ rejects. Errors are caught by the seat whose job is to reject.
 |3|12:26→12:35|R1 minimum-set batch empty|repaired, agreed|
 |4|12:36→12:54|R1 known/as_of, R2 late-scan knowledge|repaired, agreed|
 Final main.py 107,689 B sha256 4e55bd1b…3643. Clean container:
-Actions run 50588881867, --network none, /health ok.
+Actions run 50590461976 (public repo), --network none, /health ok.
 ## Teamwork evidence
 2,049 room messages; 10 blocking findings, each with smallest
 reproduction, repair revision, Docker retest, explicit agreement.
