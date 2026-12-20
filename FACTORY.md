@@ -35,11 +35,11 @@ error codes from the track appear in them.
   recorded in this file with time and content, never hidden.
 
 ## What failed / recovery from bad work
-To be completed from the submitted room log only: each rejection, the
-named failure, the repair revision, and the re-verdict, with timestamps.
-No failure is claimed here that the room log does not show. If a stage was
-accepted first time, this section says so plainly — correct work accepted
-first time loses nothing under the rubric.
+Recorded in "Measured run — 20 Dec 2026" below, from room.json only:
+every stage was rejected at least once (stage 1: R1–R4; stage 2:
+R1–R3; stage 3: R1; stage 4: R1 then R2), each rejection naming the
+failure, the repair, the Docker retest, and the reviewer's explicit
+agreement. No failure is claimed here that the room log does not show.
 
 ## Measured cost and time
 - Model spend: seats run on the free BAND tier with GitHub Copilot Auto;
@@ -48,8 +48,9 @@ first time loses nothing under the rubric.
   session logs only, so GitHub Copilot seats do not appear in it; per the
   participant guide their model, time, and spend are reported here instead.
   The generated usage.json is still committed as produced.
-- Room time per stage (dispatch to accepted checkpoint, WIB): to be
-  filled from room.json timestamps before submit — never estimated.
+- Room time per stage (dispatch to accepted checkpoint, WIB, from
+  room.json): stage 1 12:03→12:14 · stage 2 12:16→12:25 ·
+  stage 3 12:26→12:35 · stage 4 12:36→12:54.
 
 ## Stand it up again
 1. Install BAND Desktop, create three seats named express-lead,
