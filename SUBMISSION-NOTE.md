@@ -41,3 +41,17 @@ the honest limits above are unchanged.
 - Not claimed: the official harness check was not re-run in this pass
   (the local environment lacks its httpx dependency), so no harness
   pass is asserted here.
+
+## Second pass — 21 Dec 2026, before the edit deadline
+Documentation-only corrections; no stage code, mandate, room.json, or
+usage.json byte changed, and nothing was backfilled.
+- FACTORY.md: two pre-submit template placeholders ("to be completed /
+  to be filled") replaced with the measured-run record already in the
+  same file (rejections R1–R4/R1–R3/R1/R1+R2; stage times
+  12:03→12:14, 12:16→12:25, 12:26→12:35, 12:36→12:54 WIB).
+- PRESENTATION.md: stale "harness check still to run before submit"
+  replaced with the same not-claimed disclosure as above.
+- README.md: harness command clarified as run from a challenge-repo
+  checkout; the harness is not vendored in this repository.
+- Re-verified this pass: local factory tests 17/17 OK; stage-4
+  main.py/Dockerfile/RUN.md hashes identical to the values above.
