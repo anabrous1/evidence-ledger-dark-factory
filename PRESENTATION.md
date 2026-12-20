@@ -22,8 +22,9 @@ export) — zero in-stage steering.
 Stages built in place; only final cumulative tree exported, so
 stage-1..3 folders are not reconstructed — their hashes/verdicts
 live in room.json. Video is an evidence deck from the real room
-log, not a screen recording. Official harness check still to run
-from the challenge repo before submit.
+log, not a screen recording. The official harness check was not
+re-run in the 21 Dec verification pass, so no harness pass is
+claimed (see SUBMISSION-NOTE.md addendum).
 ## Reproduce
 stage-4/RUN.md: docker build -t exposure . && docker run --rm
 -p 8080:8080 -e PORT=8080 -v exposure-data:/data exposure
