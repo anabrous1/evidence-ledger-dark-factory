@@ -91,7 +91,9 @@ Stages were built in place in one workspace, so only the final
 cumulative tree was exported; stage 1–3 acceptance evidence (hashes,
 findings, verdicts) is in room.json. This is stated honestly rather
 than reconstructing stage folders after the fact.
-Clean-container proof after export: GitHub Actions run 50588881867,
-docker build + run --network none + /health {"status":"ok"}.
+Clean-container proof after export: GitHub Actions run 50590461976 in
+this public repository (success, 20 Dec 2026), docker build + run
+--network none + /health {"status":"ok"}. See the 21 Dec 2026
+verification addendum in SUBMISSION-NOTE.md.
 Model spend $0 (free BAND tier, Copilot Auto); room wall time
 11:58–12:58 WIB.
